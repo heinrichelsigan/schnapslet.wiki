@@ -14,5 +14,5 @@ Start Applet with Appletviewer
 Compile
 >`javac.exe -Xlint:deprecation -Xlint:unchecked *.java`
 
-Build jar file
+Build jar file (be careful with that)
 >`jar.exe cvf schnapsen.jar *.class *.java cardpics\*.gif`
