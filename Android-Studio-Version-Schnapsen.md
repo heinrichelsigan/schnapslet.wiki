@@ -1,6 +1,8 @@
-[Android Studio Version](https://github.com/heinrichelsigan/schnapslet/tree/master/android/Schnapslet) can be found under: > `schnapslet/android/Schnapslet/`
+[Android Studio Version](https://github.com/heinrichelsigan/schnapslet/tree/master/android/Schnapslet) is located under: 
 
-![](https://github.com/heinrichelsigan/schnapslet/blob/master/android/Screenshot_2018-06-21-13-19-05.png)
-![](https://github.com/heinrichelsigan/schnapslet/blob/master/android/Screenshot_2018-06-21-13-20-40.png)
-![](https://github.com/heinrichelsigan/schnapslet/blob/master/android/Screenshot_2018-06-21-13-20-52.png)
-![](https://github.com/heinrichelsigan/schnapslet/blob/master/android/Screenshot_2018-06-21-13-20-55.png)
+> `schnapslet/android/Schnapslet/`
+
+![Schnapsen Android Aplication](https://github.com/heinrichelsigan/schnapslet/blob/master/android/Screenshot_2018-06-21-23-14-51.png)
+![](https://github.com/heinrichelsigan/schnapslet/blob/master/android/Screenshot_2018-06-22-01-03-29.png)
+![](https://github.com/heinrichelsigan/schnapslet/blob/master/android/Screenshot_2018-06-22-01-03-47.png)
+![](https://github.com/heinrichelsigan/schnapslet/blob/master/android/Screenshot_2018-06-22-01-03-55.png)
