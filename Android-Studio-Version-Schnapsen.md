@@ -3,7 +3,7 @@
 [Schnapslet android sources](https://github.com/heinrichelsigan/schnapslet/tree/master/android/Schnapslet) are located under: 
 > `schnapslet/android/Schnapslet/`
 
-### Use [Andoid Studio](https://developer.android.com/studio/)Android Studio) to rebuild or modify Schnapslet sources
+### Use [Andoid Studio](https://developer.android.com/studio/) to rebuild or modify Schnapslet sources
 
 ![Android Studio](https://github.com/heinrichelsigan/schnapslet/blob/master/android/AjndroidStuio01.png)
 ![Android Studio starting](https://github.com/heinrichelsigan/schnapslet/blob/master/android/AjndroidStuio02.png)
