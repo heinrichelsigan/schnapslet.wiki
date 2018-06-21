@@ -1,6 +1,6 @@
 ## Schnapsen (Schnapslet) Sources for Android Studio  
 
-[Schnapslet android sources](https://github.com/heinrichelsigan/schnapslet/tree/master/android/Schnapslet) are located under: 
+### [Schnapslet android sources](https://github.com/heinrichelsigan/schnapslet/tree/master/android/Schnapslet) are located under: 
 > `schnapslet/android/Schnapslet/`
 
 ### Use [Andoid Studio](https://developer.android.com/studio/) to rebuild or modify Schnapslet sources
@@ -10,6 +10,7 @@
 Android Studio
 ![Android Studio Sources](https://github.com/heinrichelsigan/schnapslet/blob/master/android/AjndroidStuio03.png)
 ![Android Studio build](https://github.com/heinrichelsigan/schnapslet/blob/master/android/AjndroidStuio04.png)
+
 
 ## You can install pre builded **.apk** android installer package [app-Schnapslet_debug.apk](https://github.com/heinrichelsigan/schnapslet/blob/master/android/app-Schnapslet_debug.apk) to test or run Schnapslet under android
 
