@@ -12,7 +12,7 @@ Android Studio
 ![Android Studio build](https://github.com/heinrichelsigan/schnapslet/blob/master/android/AjndroidStuio04.png)
 
 
-## You can install pre builded **.apk** android application installer package [app-Schnapslet_debug.apk](https://github.com/heinrichelsigan/schnapslet/blob/master/android/app-Schnapslet_debug.apk) to test or run Schnapslet under android
+## You can install pre builded **.apk** android application installer package [app-Schnapslet_release.apk](https://github.com/heinrichelsigan/schnapslet/blob/master/android/app-Schnapslet_release.apk) or use the unsigned debug build [app-Schnapslet_debug.apk](https://github.com/heinrichelsigan/schnapslet/blob/master/android/app-Schnapslet_debug.apk) to test or run Schnapslet under android
 
 ![Schnapslet Android](https://github.com/heinrichelsigan/schnapslet/blob/master/android/Schnapsen.jpg)
 ![Schnapsen as Android Aplication](https://github.com/heinrichelsigan/schnapslet/blob/master/android/Screenshot_2018-07-03-19-51-21.png)
