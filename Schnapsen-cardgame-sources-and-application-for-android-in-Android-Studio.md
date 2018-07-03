@@ -15,6 +15,9 @@ Android Studio
 ## You can install pre builded **.apk** android application installer package [app-Schnapslet_debug.apk](https://github.com/heinrichelsigan/schnapslet/blob/master/android/app-Schnapslet_debug.apk) to test or run Schnapslet under android
 
 ![Schnapslet Android](https://github.com/heinrichelsigan/schnapslet/blob/master/android/Schnapsen.jpg)
+![Schnapsen as Android Aplication](https://github.com/heinrichelsigan/schnapslet/blob/master/android/Screenshot_2018-07-03-19-51-21.png)
+![Menu mit Start, Ende und Hilfe](https://github.com/heinrichelsigan/schnapslet/blob/master/android/Screenshot_2018-07-03-19-51-26.png)
+![Schnapsen - Kartenspiel](https://github.com/heinrichelsigan/schnapslet/blob/master/android/Screenshot_2018-07-03-19-51-33.png)
 ![Schnapsen Android Aplication](https://github.com/heinrichelsigan/schnapslet/blob/master/android/Screenshot_2018-06-21-23-14-51.png)
 ![](https://github.com/heinrichelsigan/schnapslet/blob/master/android/Screenshot_2018-06-22-01-03-29.png)
 ![](https://github.com/heinrichelsigan/schnapslet/blob/master/android/Screenshot_2018-06-22-01-03-47.png)
