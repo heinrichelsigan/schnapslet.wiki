@@ -9,12 +9,11 @@
 
 ![Android Studio](https://github.com/heinrichelsigan/schnapslet/blob/master/cardpics/2023-02-09_schnapslet_169-android_studio.png?raw=true)
 
-## You can install pre builded **.apk** android application installer package [app-release.apk](https://github.com/heinrichelsigan/schnapslet/blob/master/android/app/build/outputs/apk/release/app-release.apk) or use the unsigned debug build [app-Schnapslet_debug.apk](https://github.com/heinrichelsigan/schnapslet/blob/master/android/app/build/outputs/apk/debug/app-debug.apk) to test or run Schnapslet under android
+### You can install pre builded **.apk** android application installer package [app-release.apk](https://github.com/heinrichelsigan/schnapslet/blob/master/android/app/build/outputs/apk/release/app-release.apk) or use the unsigned debug build [app-Schnapslet_debug.apk](https://github.com/heinrichelsigan/schnapslet/blob/master/android/app/build/outputs/apk/debug/app-debug.apk) to test or run Schnapslet under android.
 
-![Schnapslet Android](https://github.com/heinrichelsigan/schnapslet/blob/master/android/Schnapsen.jpg)
+## Schnaplet apk screen record (.gif)
 
-![](https://github.com/heinrichelsigan/schnapslet/blob/master/cardpics/2023-02-08_schnapslet_1_69.gif?raw=true)
-![](https://github.com/heinrichelsigan/schnapslet/blob/master/cardpics/2023-02-08_schnapslet_1_6_9.gif?raw=true)
+![Schnapslet animated gif](https://github.com/heinrichelsigan/schnapslet/blob/master/cardpics/2023-02-09_schnapslet_android_nexus_s.gif?raw=true)
 
 ## Schnapsen (Schnapslet) as classic java.awt.Applet 
 
