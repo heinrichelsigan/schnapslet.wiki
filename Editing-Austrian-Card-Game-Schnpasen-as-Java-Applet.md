@@ -1,15 +1,16 @@
 Welcome to the Schnapseb wiki!
 
-
 Schnapslet is the popular austrian card game Schnpasen as Java Applet.
 The Applet can be started as application too.
+
+[Schnapsen java.awt.Applet (year 2000)](https://youtu.be/7Fw7-R2quvE)
 
 Start Schnapslet Applet as Java Application
 >`set CLASSPATH="c:\Program Files\Java\jdk-18.0.2\lib"`
 
 >`java -cp %CLASSPATH%;.\;.\at\area23 schnapslet`
 
-![run_java_classic_application](https://user-images.githubusercontent.com/16463104/182265985-c9039cf0-7fad-4ed5-a0c5-185c65bcc81f.png)
+![run_java_classic_application](https://github.com/heinrichelsigan/schnapslet/blob/master/cardpics/2023-02-09_java_awt_Applet_schnapslet_2000.gif?raw=true)
 
 Compile
 >`set MYCLASSPATH=%CLASSPATH%;.\;.\at\area23\;`
